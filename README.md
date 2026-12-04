@@ -4,7 +4,7 @@ Tethered shooting for Mac, Capture One style: plug in your camera and every shot
 
 ## Watch the 1-minute tour
 
-https://github.com/user-attachments/assets/d859603a-f023-496c-92f5-7595bfb73c47
+https://github.com/user-attachments/assets/13091947-e30b-4754-a412-6969437c2e92
 
 ## Download
 
